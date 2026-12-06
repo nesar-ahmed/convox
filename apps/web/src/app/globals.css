@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-canvas: #f4f1e8;
+  --color-ink: #171610;
+  --color-muted: #6d6a5f;
+  --color-panel: #fffef9;
+  --color-acid: #d9ff63;
+  --color-lilac: #d8d1ff;
+  --color-sky: #bce6ff;
+  --color-peach: #ffd5bd;
+
+  --font-sans: 'Avenir Next', 'Avenir', 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-mono: 'SFMono-Regular', 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    background-image:
+      radial-gradient(circle at 8% 0%, rgb(217 255 99 / 20%), transparent 28rem),
+      radial-gradient(circle at 95% 8%, rgb(216 209 255 / 34%), transparent 30rem);
+  }
+
+  ::selection {
+    @apply bg-acid text-ink;
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
