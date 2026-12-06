@@ -1,0 +1,13 @@
+process.env.NODE_ENV = 'test';
+process.env.APP_NAME = 'Convox API';
+process.env.PORT = '4000';
+process.env.API_PREFIX = 'api';
+process.env.CORS_ORIGIN = 'http://localhost:3000';
+process.env.DATABASE_PATH = ':memory:';
+process.env.DATABASE_SYNCHRONIZE = 'true';
+process.env.DATABASE_LOGGING = 'false';
+process.env.SWAGGER_ENABLED = 'false';
+process.env.SWAGGER_PATH = 'docs';
+process.env.AUTH_SECRET = 'convox-test-secret';
+process.env.AUTH_TOKEN_TTL_SECONDS = '604800';
+process.env.AUTH_COOKIE_NAME = 'convox_session';
